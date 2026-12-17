@@ -403,7 +403,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const smsText = `[시화MTV 푸르지오 디오션]\n신규 상담접수(방정환 이사)\n성함: ${name}\n연락처: ${phone}\n방문: ${date}${time ? ` ${time}` : ""}${memo ? `\n문의: ${memo}` : ""}`;
 
     const smsPayload = {
-      to: "010-9067-1907",
+      to: "01090671907",
       receiver: "01090671907",
       text: smsText,
       message: smsText,
